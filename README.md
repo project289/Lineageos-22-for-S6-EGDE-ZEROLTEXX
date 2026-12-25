@@ -61,7 +61,7 @@ If you find more bugs, please open an issue with logs (`adb logcat`, `dmesg`).
 |------|---------|
 | Android version | 15 (LineageOS 22.1) |
 | Device | Samsung Galaxy S6 Edge (zeroltexx) |
-| Build date 2067 fahh currently stopped 
+| Build date 2067 |fahh currently stopped 
  Crave.io |
 | Kernel version | 3.10 (Exynos 7420) |
 | Status | Experimental / Alpha |
