@@ -199,9 +199,7 @@ CHANGES:
 - Added BSP HAL packages to PRODUCT_PACKAGES (composer, mapper, OMX)
 
 
-================================================================================
 2. REPOSITORY: project289/android_device_samsung_universal7420-common (lineage-22.1)
-================================================================================
 
 File: BoardConfigCommon.mk
 ────────────────────────────────────────────────────────────────────────────────
@@ -230,9 +228,7 @@ CHANGES:
 - Reduced ZRAM size from 2147483648 (2 GB) to 1610612736 (1.5 GB)
 
 
-================================================================================
 3. REPOSITORY: project289/android_kernel_samsung_universal7420 (lineage-22.1)
-================================================================================
 
 File: arch/arm64/configs/exynos7420-zerolte_defconfig
 ────────────────────────────────────────────────────────────────────────────────
@@ -258,10 +254,7 @@ File: arch/arm64/mm/proc.S
 CHANGES:
 - Removed stray "#" character at the end of line 193 (assembler error fix)
 
-
-================================================================================
 4. REPOSITORY: project289/s6_manifests (main branch)
-================================================================================
 
 File: zeroltexx.xml
 ────────────────────────────────────────────────────────────────────────────────
@@ -278,10 +271,7 @@ CHANGES:
 - Updated LineageOS/android_hardware_samsung_slsi_openmax from lineage-22.0 to lineage-19.1
 - Updated project289/7420_patches from android15 to lineage-20.0
 
-
-================================================================================
 5. REPOSITORY: project289/7420_patches (lineage-20.0)
-================================================================================
 
 Files: Various .patch files
 ────────────────────────────────────────────────────────────────────────────────
@@ -296,10 +286,7 @@ CHANGES:
   * packages_modules_NetworkStack/0001-Revert-Enable-parsing-netlink-events-from-kernel-sin.patch
   * system_security/0001-keystore-hackup.patch
 
-
-================================================================================
 6. CLONED (ADDED) REPOSITORIES (Not Edited)
-================================================================================
 
 Repo: samsungexynos7420/android_hardware_samsung_slsi-linaro_exynos (lineage-21.0)
 Repo: samsungexynos7420/android_hardware_samsung_slsi-linaro_exynos5 (lineage-21.0)
@@ -308,10 +295,7 @@ Repo: samsungexynos7420/android_hardware_samsung_slsi-linaro_graphics (lineage-2
 Repo: samsungexynos7420/android_hardware_samsung_slsi-linaro_config (lineage-21.0)
 Repo: samsungexynos7420/android_device_samsung_slsi_sepolicy (lineage-21)
 
-
-================================================================================
 7. PUSHED TO GITHUB
-================================================================================
 
 All changes in the following repos have been pushed to the specified branches:
 
@@ -321,10 +305,7 @@ Repo: project289/android_kernel_samsung_universal7420  → branch lineage-22.1
 Repo: project289/s6_manifests                           → branch main 
 Repo: project289/7420_patches                           → branch lineage-20.0 
 
-
-===========================
 10. SUMMARY
-================================================================================
 
 Total files edited:               ~15
 Total files created:              ~8
@@ -334,11 +315,8 @@ Total repositories pushed:        5
 
 All device tree, kernel, manifest, and patch changes are on GitHub.
 All BSP and sepolicy repos are cloned and integrated.
-The build source is syncing to F:/lineage.
 
-================================================================================
 END OF REPORT
-================================================================================
 
 and WAy MOre FILES THAT WERE EDITED 
 WHY is it not HERE 
