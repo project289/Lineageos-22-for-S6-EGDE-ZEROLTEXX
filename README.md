@@ -74,19 +74,26 @@ If you find more bugs, please open an issue with logs (`adb logcat`, `dmesg`).
 
 Credits & Source Code
 Component	Source Repository
+
 Common device tree	samsungexynos7420/android_device_samsung_universal7420-common
+
 Device tree (zeroltexx)	samsungexynos7420/android_device_samsung_zeroltexx
+
 Kernel source (GPLv2)	samsungexynos7420/android_kernel_samsung_universal7420
+
 Vendor blobs	samsungexynos7420/proprietary_vendor_samsung
+
 Patches	samsungexynos7420/7420_patches
+
 check for source code at my manifest or at https://github.com/project289/s6_manifests
 
 Special Thanks
+
 The LineageOS Team 
-fakemanoan –
+fakemanoan
 The samsungexynos7420 organization – 
 The Android Open Source Project (AOSP).
-Crave.io – for providing free cloud build servers (even though I got banned, for some  skibidi reason i got unbanned
+
 All other contributors (Ivan_Meler, Enesuzun2002, Ananjaser1211, etc.).
 
  License
