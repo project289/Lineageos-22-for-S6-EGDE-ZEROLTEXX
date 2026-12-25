@@ -61,7 +61,7 @@ If you find more bugs, please open an issue with logs (`adb logcat`, `dmesg`).
 |------|---------|
 | Android version | 15 (LineageOS 22.1) |
 | Device | Samsung Galaxy S6 Edge (zeroltexx) |
-| Build date 2067 fahh
+| Build date 2067 fahh currently stopped 
  Crave.io |
 | Kernel version | 3.10 (Exynos 7420) |
 | Status | Experimental / Alpha |
@@ -120,17 +120,15 @@ If you want to build this ROM yourself, use the manifest from:
 
  **[project289/s6_manifests](https://github.com/project289/s6_manifests)**
 
-IF YOU ALSO EDITED YOU MUST GIVE CREDIT TO RIGHT PATH ONLY GIVE CRedit ME IF YOU EDITED THE FILES THAT 
-WERE EDITED BY ME 
+
 THESE ARE THE FILES I HAVE UPDATED
 
 
-================================================================================
 S6 Edge Android 15 Build – File Edits Summary
 Project: LineageOS 22.1 (Android 15) for Samsung Galaxy S6 Edge (zeroltexx)
 Developer: project289 (Freewriter27654)
 Date: July 13, 2067
-================================================================================
+
 
 ================================================================================
 1. REPOSITORY: project289/android_device_samsung_zeroltexx (lineage-22.1)
